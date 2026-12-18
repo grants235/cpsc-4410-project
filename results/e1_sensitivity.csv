@@ -1,0 +1,1341 @@
+model,k,applicant,baseline,tie,reasons,c1,c2,c3,personal_status,age,foreign_worker
+LogReg,2,569,zero,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,569,mean,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,569,typical,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,569,approved_mean,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,569,approved_medoid,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,166,zero,False,0 6,True,True,True,0.0,0.0,0.0
+LogReg,2,166,mean,False,0 6,True,True,True,0.0,0.0,0.0
+LogReg,2,166,typical,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,166,approved_mean,False,0 6,True,False,True,0.0,0.0,0.0
+LogReg,2,166,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,829,zero,False,1 11,True,True,True,0.0,0.0,0.0
+LogReg,2,829,mean,False,1 11,True,True,True,0.0,0.0,0.0
+LogReg,2,829,typical,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,829,approved_mean,False,1 11,True,False,True,0.0,0.0,0.0
+LogReg,2,829,approved_medoid,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,79,zero,False,0 5,True,True,True,0.0,0.0,0.0
+LogReg,2,79,mean,False,0 5,True,False,True,0.0,0.0,0.0
+LogReg,2,79,typical,False,0 8,True,False,True,1.0,0.0,0.0
+LogReg,2,79,approved_mean,False,0 2,True,False,True,0.0,0.0,0.0
+LogReg,2,79,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,964,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,964,mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,964,typical,False,0 3,True,False,True,0.0,0.0,0.0
+LogReg,2,964,approved_mean,False,0 3,True,False,True,0.0,0.0,0.0
+LogReg,2,964,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,130,zero,False,1 3,True,True,True,0.0,0.0,0.0
+LogReg,2,130,mean,False,1 3,True,True,True,0.0,0.0,0.0
+LogReg,2,130,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,130,approved_mean,False,1 3,True,False,True,0.0,0.0,0.0
+LogReg,2,130,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,125,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,125,mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,125,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,125,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,125,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,158,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,158,mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,158,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,158,approved_mean,False,0 3,True,False,True,0.0,0.0,0.0
+LogReg,2,158,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,284,zero,False,3 8,True,True,True,1.0,0.0,0.0
+LogReg,2,284,mean,False,3 8,True,True,True,1.0,0.0,0.0
+LogReg,2,284,typical,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,284,approved_mean,False,3 8,True,False,True,1.0,0.0,0.0
+LogReg,2,284,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,31,zero,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,31,mean,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,31,typical,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,31,approved_mean,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,31,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,4,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,4,mean,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,4,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,4,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,4,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,925,zero,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,925,mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,925,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,925,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,925,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,885,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,885,mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,885,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,885,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,885,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,775,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,775,mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,775,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,775,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,775,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,174,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,174,mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,174,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,174,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,174,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,116,zero,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,116,mean,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,116,typical,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,116,approved_mean,False,0 1,True,False,True,0.0,0.0,0.0
+LogReg,2,116,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,658,zero,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,658,mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,658,typical,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,658,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,658,approved_medoid,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,919,zero,False,0 5,True,True,True,0.0,0.0,0.0
+LogReg,2,919,mean,False,0 14,True,True,True,0.0,0.0,0.0
+LogReg,2,919,typical,False,0 14,True,True,True,0.0,0.0,0.0
+LogReg,2,919,approved_mean,False,0 14,True,False,True,0.0,0.0,0.0
+LogReg,2,919,approved_medoid,False,0 14,True,True,True,0.0,0.0,0.0
+LogReg,2,878,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,878,mean,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,878,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,878,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,878,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,617,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,617,mean,False,0 15,True,True,True,0.0,0.0,0.0
+LogReg,2,617,typical,False,0 15,True,True,True,0.0,0.0,0.0
+LogReg,2,617,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,617,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+LogReg,2,924,zero,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,924,mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,924,typical,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,924,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,924,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,639,zero,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,639,mean,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,639,typical,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,639,approved_mean,False,0 1,True,False,True,0.0,0.0,0.0
+LogReg,2,639,approved_medoid,False,0 1,True,True,True,0.0,0.0,0.0
+LogReg,2,491,zero,False,2 4,True,True,True,0.0,0.0,0.0
+LogReg,2,491,mean,False,2 11,True,True,True,0.0,0.0,0.0
+LogReg,2,491,typical,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,491,approved_mean,False,2 11,True,True,True,0.0,0.0,0.0
+LogReg,2,491,approved_medoid,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,507,zero,False,2 3,True,True,True,0.0,0.0,0.0
+LogReg,2,507,mean,False,2 3,True,True,True,0.0,0.0,0.0
+LogReg,2,507,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,507,approved_mean,False,2 3,True,True,True,0.0,0.0,0.0
+LogReg,2,507,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,741,zero,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,741,mean,False,2 13,True,True,True,0.0,0.0,0.0
+LogReg,2,741,typical,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,741,approved_mean,False,2 13,True,True,True,0.0,0.0,0.0
+LogReg,2,741,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,359,zero,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,359,mean,False,0 14,True,True,True,0.0,0.0,0.0
+LogReg,2,359,typical,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,359,approved_mean,False,0 14,True,False,True,0.0,0.0,0.0
+LogReg,2,359,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,986,zero,False,2 8,True,True,True,1.0,0.0,0.0
+LogReg,2,986,mean,False,2 8,True,True,True,1.0,0.0,0.0
+LogReg,2,986,typical,False,2 8,True,False,True,1.0,0.0,0.0
+LogReg,2,986,approved_mean,False,2 8,True,True,True,1.0,0.0,0.0
+LogReg,2,986,approved_medoid,False,2 8,True,True,True,1.0,0.0,0.0
+LogReg,2,771,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,771,mean,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,771,typical,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,771,approved_mean,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,771,approved_medoid,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,663,zero,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,663,mean,False,6 13,True,True,True,0.0,0.0,0.0
+LogReg,2,663,typical,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,663,approved_mean,False,0 13,True,False,True,0.0,0.0,0.0
+LogReg,2,663,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+LogReg,2,668,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,668,mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,668,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,668,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,668,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,432,zero,False,0 15,True,True,True,0.0,0.0,0.0
+LogReg,2,432,mean,False,0 15,True,True,True,0.0,0.0,0.0
+LogReg,2,432,typical,False,0 15,True,True,True,0.0,0.0,0.0
+LogReg,2,432,approved_mean,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,432,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+LogReg,2,487,zero,False,3 11,True,True,True,0.0,0.0,0.0
+LogReg,2,487,mean,False,3 11,True,True,True,0.0,0.0,0.0
+LogReg,2,487,typical,False,3 11,True,False,True,0.0,0.0,0.0
+LogReg,2,487,approved_mean,False,3 11,True,False,True,0.0,0.0,0.0
+LogReg,2,487,approved_medoid,False,3 11,True,False,True,0.0,0.0,0.0
+LogReg,2,68,zero,False,3 11,True,True,True,0.0,0.0,0.0
+LogReg,2,68,mean,False,11 13,True,True,True,0.0,0.0,0.0
+LogReg,2,68,typical,False,11 13,True,False,True,0.0,0.0,0.0
+LogReg,2,68,approved_mean,False,11 13,True,False,True,0.0,0.0,0.0
+LogReg,2,68,approved_medoid,False,11 13,True,False,True,0.0,0.0,0.0
+LogReg,2,285,zero,False,0 4,True,True,True,0.0,0.0,0.0
+LogReg,2,285,mean,False,0 4,True,True,True,0.0,0.0,0.0
+LogReg,2,285,typical,False,0 4,True,True,True,0.0,0.0,0.0
+LogReg,2,285,approved_mean,False,0 4,True,True,True,0.0,0.0,0.0
+LogReg,2,285,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,711,zero,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,711,mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,711,typical,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,711,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,711,approved_medoid,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,152,zero,False,1 4,True,True,True,0.0,0.0,0.0
+LogReg,2,152,mean,False,1 4,True,False,True,0.0,0.0,0.0
+LogReg,2,152,typical,False,0 1,True,False,True,0.0,0.0,0.0
+LogReg,2,152,approved_mean,False,1 4,True,False,True,0.0,0.0,0.0
+LogReg,2,152,approved_medoid,False,0 1,True,False,True,0.0,0.0,0.0
+LogReg,2,656,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,656,mean,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,656,typical,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,656,approved_mean,False,0 3,True,False,True,0.0,0.0,0.0
+LogReg,2,656,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,189,zero,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,189,mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,189,typical,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,189,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,189,approved_medoid,False,0 2,True,True,True,0.0,0.0,0.0
+LogReg,2,630,zero,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,630,mean,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,630,typical,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,630,approved_mean,False,0 8,True,False,True,1.0,0.0,0.0
+LogReg,2,630,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,779,zero,False,0 3,True,True,True,0.0,0.0,0.0
+LogReg,2,779,mean,False,3 6,True,True,True,0.0,0.0,0.0
+LogReg,2,779,typical,False,0 8,True,False,True,1.0,0.0,0.0
+LogReg,2,779,approved_mean,False,0 3,True,False,True,0.0,0.0,0.0
+LogReg,2,779,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,142,zero,False,0 5,True,True,True,0.0,0.0,0.0
+LogReg,2,142,mean,False,0 5,True,True,True,0.0,0.0,0.0
+LogReg,2,142,typical,False,0 1,True,False,True,0.0,0.0,0.0
+LogReg,2,142,approved_mean,False,0 2,True,False,True,0.0,0.0,0.0
+LogReg,2,142,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+LogReg,2,959,zero,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,959,mean,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,959,typical,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,959,approved_mean,False,0 11,True,False,True,0.0,0.0,0.0
+LogReg,2,959,approved_medoid,False,0 11,True,True,True,0.0,0.0,0.0
+LogReg,2,648,zero,False,3 11,True,True,True,0.0,0.0,0.0
+LogReg,2,648,mean,False,3 11,True,True,True,0.0,0.0,0.0
+LogReg,2,648,typical,False,3 11,True,False,True,0.0,0.0,0.0
+LogReg,2,648,approved_mean,False,3 11,True,False,True,0.0,0.0,0.0
+LogReg,2,648,approved_medoid,False,3 11,True,False,True,0.0,0.0,0.0
+LogReg,2,341,zero,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,341,mean,False,0 14,True,True,True,0.0,0.0,0.0
+LogReg,2,341,typical,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,2,341,approved_mean,False,0 14,True,False,True,0.0,0.0,0.0
+LogReg,2,341,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+LogReg,4,569,zero,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,569,mean,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,569,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,569,approved_mean,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,569,approved_medoid,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,166,zero,False,0 5 6 8,True,True,True,1.0,0.0,0.0
+LogReg,4,166,mean,False,0 5 6 8,True,True,True,1.0,0.0,0.0
+LogReg,4,166,typical,False,0 6 7 8,True,True,True,1.0,0.0,0.0
+LogReg,4,166,approved_mean,False,0 2 6 8,True,True,True,1.0,0.0,0.0
+LogReg,4,166,approved_medoid,False,0 6 8 18,True,True,True,1.0,0.0,0.0
+LogReg,4,829,zero,False,0 1 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,829,mean,False,0 1 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,829,typical,False,0 1 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,829,approved_mean,False,0 1 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,829,approved_medoid,False,0 1 11 17,True,True,True,0.0,0.0,0.0
+LogReg,4,79,zero,False,0 1 5 12,True,True,True,0.0,1.0,0.0
+LogReg,4,79,mean,False,0 1 2 5,True,True,True,0.0,0.0,0.0
+LogReg,4,79,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,79,approved_mean,False,0 1 2 5,True,False,True,0.0,0.0,0.0
+LogReg,4,79,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+LogReg,4,964,zero,False,0 3 5 12,True,True,True,0.0,1.0,0.0
+LogReg,4,964,mean,False,0 2 3 5,True,True,True,0.0,0.0,0.0
+LogReg,4,964,typical,False,0 3 8 12,True,True,True,1.0,1.0,0.0
+LogReg,4,964,approved_mean,False,0 2 3 5,True,True,True,0.0,0.0,0.0
+LogReg,4,964,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+LogReg,4,130,zero,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,130,mean,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,130,typical,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,130,approved_mean,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,130,approved_medoid,False,0 1 3 8,True,True,True,1.0,0.0,0.0
+LogReg,4,125,zero,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+LogReg,4,125,mean,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+LogReg,4,125,typical,False,0 3 7 15,True,True,True,0.0,0.0,0.0
+LogReg,4,125,approved_mean,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+LogReg,4,125,approved_medoid,False,0 3 15 18,True,True,True,0.0,0.0,0.0
+LogReg,4,158,zero,False,0 2 3 15,True,True,True,0.0,0.0,0.0
+LogReg,4,158,mean,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+LogReg,4,158,typical,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+LogReg,4,158,approved_mean,False,0 2 3 13,True,True,True,0.0,0.0,0.0
+LogReg,4,158,approved_medoid,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+LogReg,4,284,zero,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+LogReg,4,284,mean,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+LogReg,4,284,typical,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+LogReg,4,284,approved_mean,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+LogReg,4,284,approved_medoid,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+LogReg,4,31,zero,False,0 5 12 13,True,True,True,0.0,1.0,0.0
+LogReg,4,31,mean,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+LogReg,4,31,typical,False,0 1 4 13,True,True,True,0.0,0.0,0.0
+LogReg,4,31,approved_mean,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+LogReg,4,31,approved_medoid,False,0 1 13 18,True,True,True,0.0,0.0,0.0
+LogReg,4,4,zero,False,0 3 11 17,True,True,True,0.0,0.0,0.0
+LogReg,4,4,mean,False,0 3 5 11,True,True,True,0.0,0.0,0.0
+LogReg,4,4,typical,False,0 3 11 15,True,True,True,0.0,0.0,0.0
+LogReg,4,4,approved_mean,False,0 3 5 11,True,True,True,0.0,0.0,0.0
+LogReg,4,4,approved_medoid,False,0 3 11 15,True,True,True,0.0,0.0,0.0
+LogReg,4,925,zero,False,0 2 3 15,True,True,True,0.0,0.0,0.0
+LogReg,4,925,mean,False,0 2 3 13,True,True,True,0.0,0.0,0.0
+LogReg,4,925,typical,False,0 2 3 15,True,True,True,0.0,0.0,0.0
+LogReg,4,925,approved_mean,False,0 2 3 13,True,True,True,0.0,0.0,0.0
+LogReg,4,925,approved_medoid,False,0 2 3 15,True,True,True,0.0,0.0,0.0
+LogReg,4,885,zero,False,0 3 5 8,True,True,True,1.0,0.0,0.0
+LogReg,4,885,mean,False,0 3 5 8,True,True,True,1.0,0.0,0.0
+LogReg,4,885,typical,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+LogReg,4,885,approved_mean,False,0 2 3 8,True,True,True,1.0,0.0,0.0
+LogReg,4,885,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+LogReg,4,775,zero,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+LogReg,4,775,mean,False,0 3 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,775,typical,False,0 3 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,775,approved_mean,False,0 3 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,775,approved_medoid,False,0 3 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,174,zero,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+LogReg,4,174,mean,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+LogReg,4,174,typical,False,0 3 10 15,True,True,True,0.0,0.0,0.0
+LogReg,4,174,approved_mean,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+LogReg,4,174,approved_medoid,False,0 3 15 18,True,True,True,0.0,0.0,0.0
+LogReg,4,116,zero,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,116,mean,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,116,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,116,approved_mean,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,116,approved_medoid,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,658,zero,False,0 2 8 15,True,True,True,1.0,0.0,0.0
+LogReg,4,658,mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+LogReg,4,658,typical,False,0 2 8 15,True,True,True,1.0,0.0,0.0
+LogReg,4,658,approved_mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+LogReg,4,658,approved_medoid,False,0 2 8 15,True,True,True,1.0,0.0,0.0
+LogReg,4,919,zero,False,0 5 7 14,True,True,True,0.0,0.0,0.0
+LogReg,4,919,mean,False,0 5 7 14,True,True,True,0.0,0.0,0.0
+LogReg,4,919,typical,False,0 1 7 14,True,True,True,0.0,0.0,0.0
+LogReg,4,919,approved_mean,False,0 2 5 14,True,True,True,0.0,0.0,0.0
+LogReg,4,919,approved_medoid,False,0 1 7 14,True,True,True,0.0,0.0,0.0
+LogReg,4,878,zero,False,0 3 5 11,True,True,True,0.0,0.0,0.0
+LogReg,4,878,mean,False,0 3 5 11,True,True,True,0.0,0.0,0.0
+LogReg,4,878,typical,False,0 3 6 11,True,True,True,0.0,0.0,0.0
+LogReg,4,878,approved_mean,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+LogReg,4,878,approved_medoid,False,0 3 11 12,True,True,True,0.0,1.0,0.0
+LogReg,4,617,zero,False,0 3 15 17,True,True,True,0.0,0.0,0.0
+LogReg,4,617,mean,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+LogReg,4,617,typical,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+LogReg,4,617,approved_mean,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+LogReg,4,617,approved_medoid,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+LogReg,4,924,zero,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,924,mean,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,924,typical,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,924,approved_mean,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,924,approved_medoid,False,0 2 8 13,True,True,True,1.0,0.0,0.0
+LogReg,4,639,zero,False,0 1 15 17,True,True,True,0.0,0.0,0.0
+LogReg,4,639,mean,False,0 1 5 13,True,True,True,0.0,0.0,0.0
+LogReg,4,639,typical,False,0 1 13 15,True,True,True,0.0,0.0,0.0
+LogReg,4,639,approved_mean,False,0 1 5 13,True,True,True,0.0,0.0,0.0
+LogReg,4,639,approved_medoid,False,0 1 13 15,True,True,True,0.0,0.0,0.0
+LogReg,4,491,zero,False,0 2 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,491,mean,False,0 2 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,491,typical,False,0 2 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,491,approved_mean,False,0 2 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,491,approved_medoid,False,0 2 8 11,True,True,True,1.0,0.0,0.0
+LogReg,4,507,zero,False,0 2 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,507,mean,False,0 2 3 6,True,True,True,0.0,0.0,0.0
+LogReg,4,507,typical,False,0 2 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,507,approved_mean,False,0 2 3 6,True,True,True,0.0,0.0,0.0
+LogReg,4,507,approved_medoid,False,0 2 3 6,True,True,True,0.0,0.0,0.0
+LogReg,4,741,zero,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+LogReg,4,741,mean,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+LogReg,4,741,typical,False,0 2 7 13,True,True,True,0.0,0.0,0.0
+LogReg,4,741,approved_mean,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+LogReg,4,741,approved_medoid,False,0 2 13 18,True,True,True,0.0,0.0,0.0
+LogReg,4,359,zero,False,0 1 5 8,True,True,True,1.0,0.0,0.0
+LogReg,4,359,mean,False,0 5 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,359,typical,False,0 1 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,359,approved_mean,False,0 2 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,359,approved_medoid,False,0 1 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,986,zero,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,986,mean,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,986,typical,False,0 1 2 8,True,True,True,1.0,0.0,0.0
+LogReg,4,986,approved_mean,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,986,approved_medoid,False,0 1 2 8,True,True,True,1.0,0.0,0.0
+LogReg,4,771,zero,False,0 3 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,771,mean,False,0 3 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,771,typical,False,0 3 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,771,approved_mean,False,0 3 4 11,True,True,True,0.0,0.0,0.0
+LogReg,4,771,approved_medoid,False,0 3 8 11,True,True,True,1.0,0.0,0.0
+LogReg,4,663,zero,False,0 6 13 15,True,True,True,0.0,0.0,0.0
+LogReg,4,663,mean,False,0 5 6 13,True,True,True,0.0,0.0,0.0
+LogReg,4,663,typical,False,0 6 13 15,True,True,True,0.0,0.0,0.0
+LogReg,4,663,approved_mean,False,0 5 6 13,True,True,True,0.0,0.0,0.0
+LogReg,4,663,approved_medoid,False,0 6 13 15,True,True,True,0.0,0.0,0.0
+LogReg,4,668,zero,False,0 3 9 15,True,True,True,0.0,0.0,0.0
+LogReg,4,668,mean,False,0 3 9 14,True,True,True,0.0,0.0,0.0
+LogReg,4,668,typical,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+LogReg,4,668,approved_mean,False,0 3 9 14,True,True,True,0.0,0.0,0.0
+LogReg,4,668,approved_medoid,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+LogReg,4,432,zero,False,0 6 11 15,True,True,True,0.0,0.0,0.0
+LogReg,4,432,mean,False,0 6 11 15,True,True,True,0.0,0.0,0.0
+LogReg,4,432,typical,False,0 6 11 15,True,True,True,0.0,0.0,0.0
+LogReg,4,432,approved_mean,False,0 6 11 15,True,True,True,0.0,0.0,0.0
+LogReg,4,432,approved_medoid,False,0 6 11 15,True,True,True,0.0,0.0,0.0
+LogReg,4,487,zero,False,3 8 9 11,True,True,True,1.0,0.0,0.0
+LogReg,4,487,mean,False,3 8 9 11,True,True,True,1.0,0.0,0.0
+LogReg,4,487,typical,False,3 8 9 11,True,True,True,1.0,0.0,0.0
+LogReg,4,487,approved_mean,False,3 8 9 11,True,True,True,1.0,0.0,0.0
+LogReg,4,487,approved_medoid,False,3 8 9 11,True,True,True,1.0,0.0,0.0
+LogReg,4,68,zero,False,1 3 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,68,mean,False,1 3 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,68,typical,False,1 3 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,68,approved_mean,False,1 3 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,68,approved_medoid,False,1 3 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,285,zero,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,285,mean,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,285,typical,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,285,approved_mean,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,285,approved_medoid,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+LogReg,4,711,zero,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+LogReg,4,711,mean,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+LogReg,4,711,typical,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+LogReg,4,711,approved_mean,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+LogReg,4,711,approved_medoid,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+LogReg,4,152,zero,False,1 4 5 7,True,True,True,0.0,0.0,0.0
+LogReg,4,152,mean,False,1 4 5 7,True,True,True,0.0,0.0,0.0
+LogReg,4,152,typical,False,0 1 4 7,True,False,True,0.0,0.0,0.0
+LogReg,4,152,approved_mean,False,1 2 4 5,True,False,True,0.0,0.0,0.0
+LogReg,4,152,approved_medoid,False,0 1 7 18,True,False,True,0.0,0.0,0.0
+LogReg,4,656,zero,False,0 3 5 17,True,True,True,0.0,0.0,0.0
+LogReg,4,656,mean,False,0 3 5 13,True,True,True,0.0,0.0,0.0
+LogReg,4,656,typical,False,0 3 13 17,True,True,True,0.0,0.0,0.0
+LogReg,4,656,approved_mean,False,0 2 3 13,True,True,True,0.0,0.0,0.0
+LogReg,4,656,approved_medoid,False,0 3 13 17,True,True,True,0.0,0.0,0.0
+LogReg,4,189,zero,False,0 2 8 15,True,True,True,1.0,0.0,0.0
+LogReg,4,189,mean,False,0 2 8 13,True,True,True,1.0,0.0,0.0
+LogReg,4,189,typical,False,0 2 8 15,True,True,True,1.0,0.0,0.0
+LogReg,4,189,approved_mean,False,0 2 8 13,True,True,True,1.0,0.0,0.0
+LogReg,4,189,approved_medoid,False,0 2 8 15,True,True,True,1.0,0.0,0.0
+LogReg,4,630,zero,False,0 5 8 12,True,True,True,1.0,1.0,0.0
+LogReg,4,630,mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+LogReg,4,630,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+LogReg,4,630,approved_mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+LogReg,4,630,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+LogReg,4,779,zero,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+LogReg,4,779,mean,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+LogReg,4,779,typical,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+LogReg,4,779,approved_mean,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+LogReg,4,779,approved_medoid,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+LogReg,4,142,zero,False,0 1 5 12,True,True,True,0.0,1.0,0.0
+LogReg,4,142,mean,False,0 1 2 5,True,True,True,0.0,0.0,0.0
+LogReg,4,142,typical,False,0 1 4 12,True,True,True,0.0,1.0,0.0
+LogReg,4,142,approved_mean,False,0 1 2 5,True,True,True,0.0,0.0,0.0
+LogReg,4,142,approved_medoid,False,0 1 12 18,True,True,True,0.0,1.0,0.0
+LogReg,4,959,zero,False,0 2 7 11,True,True,True,0.0,0.0,0.0
+LogReg,4,959,mean,False,0 2 7 11,True,True,True,0.0,0.0,0.0
+LogReg,4,959,typical,False,0 1 7 11,True,True,True,0.0,0.0,0.0
+LogReg,4,959,approved_mean,False,0 2 7 11,True,True,True,0.0,0.0,0.0
+LogReg,4,959,approved_medoid,False,0 7 11 18,True,True,True,0.0,0.0,0.0
+LogReg,4,648,zero,False,3 5 11 17,True,True,True,0.0,0.0,0.0
+LogReg,4,648,mean,False,3 5 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,648,typical,False,0 3 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,648,approved_mean,False,2 3 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,648,approved_medoid,False,0 3 11 13,True,True,True,0.0,0.0,0.0
+LogReg,4,341,zero,False,0 5 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,341,mean,False,0 5 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,341,typical,False,0 4 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,341,approved_mean,False,0 2 8 14,True,True,True,1.0,0.0,0.0
+LogReg,4,341,approved_medoid,False,0 8 14 18,True,True,True,1.0,0.0,0.0
+MLP_S,2,569,zero,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,569,mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,569,typical,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,569,approved_mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,569,approved_medoid,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,166,zero,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,166,mean,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,166,typical,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,166,approved_mean,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,166,approved_medoid,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,79,zero,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_S,2,79,mean,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,79,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,79,approved_mean,False,0 1,True,False,True,0.0,0.0,0.0
+MLP_S,2,79,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,360,zero,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,360,mean,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,360,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,360,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,360,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,964,zero,False,3 12,True,True,True,0.0,1.0,0.0
+MLP_S,2,964,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,964,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,964,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,964,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,130,zero,False,3 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,130,mean,False,1 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,130,typical,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,130,approved_mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,130,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,158,zero,False,3 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,158,mean,False,3 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,158,typical,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_S,2,158,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,158,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_S,2,284,zero,False,3 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,284,mean,False,3 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,284,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,284,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,284,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,31,zero,False,5 13,False,True,True,0.0,0.0,0.0
+MLP_S,2,31,mean,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,31,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,31,approved_mean,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,31,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,965,zero,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,965,mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,965,typical,False,0 1,True,False,True,0.0,0.0,0.0
+MLP_S,2,965,approved_mean,False,0 1,True,False,True,0.0,0.0,0.0
+MLP_S,2,965,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_S,2,4,zero,False,0 11,False,True,True,0.0,0.0,0.0
+MLP_S,2,4,mean,False,0 11,False,True,True,0.0,0.0,0.0
+MLP_S,2,4,typical,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_S,2,4,approved_mean,False,0 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,4,approved_medoid,False,0 10,True,True,True,0.0,0.0,0.0
+MLP_S,2,925,zero,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,925,mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,925,typical,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,925,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,925,approved_medoid,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,804,zero,False,3 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,804,mean,False,3 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,804,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,804,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,804,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,885,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,885,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,885,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,885,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,885,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,813,zero,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,813,mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,813,typical,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,813,approved_mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,813,approved_medoid,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,431,zero,False,4 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,431,mean,False,4 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,431,typical,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,431,approved_mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,431,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,236,zero,False,3 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,236,mean,False,3 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,236,typical,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,236,approved_mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,236,approved_medoid,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,775,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,775,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,775,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,775,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,775,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_S,2,174,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,174,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,174,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,174,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,174,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,116,zero,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,116,mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,116,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,116,approved_mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,116,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,658,zero,False,2 13,False,True,True,0.0,0.0,0.0
+MLP_S,2,658,mean,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_S,2,658,typical,False,0 4,False,False,True,0.0,0.0,0.0
+MLP_S,2,658,approved_mean,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_S,2,658,approved_medoid,False,0 6,False,False,True,0.0,0.0,0.0
+MLP_S,2,919,zero,False,0 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,919,mean,False,0 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,919,typical,False,0 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,919,approved_mean,False,0 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,919,approved_medoid,False,0 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,343,zero,False,9 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,343,mean,False,0 9,True,True,True,0.0,0.0,0.0
+MLP_S,2,343,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,343,approved_mean,False,0 9,True,True,True,0.0,0.0,0.0
+MLP_S,2,343,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,878,zero,False,0 3,False,True,True,0.0,0.0,0.0
+MLP_S,2,878,mean,False,0 3,False,True,True,0.0,0.0,0.0
+MLP_S,2,878,typical,False,0 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,878,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,878,approved_medoid,False,0 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,915,zero,False,2 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,915,mean,False,2 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,915,typical,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,915,approved_mean,False,2 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,915,approved_medoid,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,924,zero,False,2 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,924,mean,False,2 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,924,typical,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,924,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,924,approved_medoid,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,639,zero,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,639,mean,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,639,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,639,approved_mean,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,639,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,491,zero,False,2 4,False,True,True,0.0,0.0,0.0
+MLP_S,2,491,mean,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_S,2,491,typical,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_S,2,491,approved_mean,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_S,2,491,approved_medoid,False,0 10,False,False,True,0.0,0.0,0.0
+MLP_S,2,507,zero,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,507,mean,False,2 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,507,typical,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,507,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,507,approved_medoid,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,741,zero,False,2 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,741,mean,False,2 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,741,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,741,approved_mean,False,2 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,741,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,359,zero,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_S,2,359,mean,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_S,2,359,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,359,approved_mean,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_S,2,359,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_S,2,986,zero,False,1 2,False,True,True,0.0,0.0,0.0
+MLP_S,2,986,mean,False,1 2,False,True,True,0.0,0.0,0.0
+MLP_S,2,986,typical,False,1 4,False,False,True,0.0,0.0,0.0
+MLP_S,2,986,approved_mean,False,1 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,986,approved_medoid,False,1 8,False,False,True,1.0,0.0,0.0
+MLP_S,2,771,zero,False,4 5,False,True,True,0.0,0.0,0.0
+MLP_S,2,771,mean,False,4 5,False,True,True,0.0,0.0,0.0
+MLP_S,2,771,typical,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_S,2,771,approved_mean,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_S,2,771,approved_medoid,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_S,2,668,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,668,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,668,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,668,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,668,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_S,2,432,zero,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,432,mean,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,432,typical,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_S,2,432,approved_mean,False,0 6,True,True,True,0.0,0.0,0.0
+MLP_S,2,432,approved_medoid,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_S,2,487,zero,False,3 9,True,True,True,0.0,0.0,0.0
+MLP_S,2,487,mean,False,9 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,487,typical,False,3 14,True,False,True,0.0,0.0,0.0
+MLP_S,2,487,approved_mean,False,3 9,True,True,True,0.0,0.0,0.0
+MLP_S,2,487,approved_medoid,False,3 14,True,False,True,0.0,0.0,0.0
+MLP_S,2,68,zero,False,5 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,68,mean,False,11 14,True,True,True,0.0,0.0,0.0
+MLP_S,2,68,typical,False,3 14,True,False,True,0.0,0.0,0.0
+MLP_S,2,68,approved_mean,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,68,approved_medoid,False,3 14,True,True,True,0.0,0.0,0.0
+MLP_S,2,285,zero,False,3 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,285,mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,285,typical,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,285,approved_mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,285,approved_medoid,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,304,zero,False,4 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,304,mean,False,4 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,304,typical,False,3 4,True,False,True,0.0,0.0,0.0
+MLP_S,2,304,approved_mean,False,4 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,304,approved_medoid,False,3 4,True,False,True,0.0,0.0,0.0
+MLP_S,2,711,zero,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_S,2,711,mean,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_S,2,711,typical,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,711,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,711,approved_medoid,False,0 10,True,True,True,0.0,0.0,0.0
+MLP_S,2,36,zero,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,36,mean,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,36,typical,False,3 11,True,False,True,0.0,0.0,0.0
+MLP_S,2,36,approved_mean,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,36,approved_medoid,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,152,zero,False,1 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,152,mean,False,1 4,True,True,True,0.0,0.0,0.0
+MLP_S,2,152,typical,False,0 1,True,False,True,0.0,0.0,0.0
+MLP_S,2,152,approved_mean,False,1 4,True,False,True,0.0,0.0,0.0
+MLP_S,2,152,approved_medoid,False,0 1,True,False,True,0.0,0.0,0.0
+MLP_S,2,656,zero,False,0 17,True,False,True,0.0,0.0,0.0
+MLP_S,2,656,mean,False,13 17,True,False,True,0.0,0.0,0.0
+MLP_S,2,656,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,656,approved_mean,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,656,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_S,2,189,zero,False,2 8,False,True,True,1.0,0.0,0.0
+MLP_S,2,189,mean,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_S,2,189,typical,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,189,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,189,approved_medoid,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,630,zero,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,630,mean,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,630,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,630,approved_mean,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,630,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,142,zero,False,0 16,True,True,True,0.0,0.0,0.0
+MLP_S,2,142,mean,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_S,2,142,typical,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_S,2,142,approved_mean,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_S,2,142,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_S,2,959,zero,False,11 14,True,True,True,0.0,0.0,0.0
+MLP_S,2,959,mean,False,11 14,True,True,True,0.0,0.0,0.0
+MLP_S,2,959,typical,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_S,2,959,approved_mean,False,0 11,True,True,True,0.0,0.0,0.0
+MLP_S,2,959,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_S,2,648,zero,False,3 18,False,True,True,0.0,0.0,0.0
+MLP_S,2,648,mean,False,3 13,False,True,True,0.0,0.0,0.0
+MLP_S,2,648,typical,False,3 13,False,False,True,0.0,0.0,0.0
+MLP_S,2,648,approved_mean,False,3 13,False,True,True,0.0,0.0,0.0
+MLP_S,2,648,approved_medoid,False,3 18,False,False,True,0.0,0.0,0.0
+MLP_S,2,341,zero,False,0 12,True,True,True,0.0,1.0,0.0
+MLP_S,2,341,mean,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,341,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,2,341,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_S,2,341,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,569,zero,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,569,mean,False,0 1 4 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,569,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,569,approved_mean,False,0 1 4 5,True,True,True,0.0,0.0,0.0
+MLP_S,4,569,approved_medoid,False,0 1 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,166,zero,False,0 2 6 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,166,mean,False,0 2 6 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,166,typical,False,0 6 7 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,166,approved_mean,False,0 2 6 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,166,approved_medoid,False,0 6 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,79,zero,False,0 1 2 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,79,mean,False,0 1 8 12,True,True,True,1.0,1.0,0.0
+MLP_S,4,79,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,79,approved_mean,False,0 1 2 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,79,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,360,zero,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,360,mean,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,360,typical,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,360,approved_mean,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,360,approved_medoid,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,964,zero,False,0 3 6 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,964,mean,False,0 3 6 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,964,typical,False,0 3 8 12,True,True,True,1.0,1.0,0.0
+MLP_S,4,964,approved_mean,False,0 2 3 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,964,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,130,zero,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+MLP_S,4,130,mean,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+MLP_S,4,130,typical,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+MLP_S,4,130,approved_mean,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+MLP_S,4,130,approved_medoid,False,0 1 3 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,158,zero,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,158,mean,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,158,typical,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,158,approved_mean,False,0 2 3 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,158,approved_medoid,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,284,zero,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,284,mean,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,284,typical,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,284,approved_mean,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,284,approved_medoid,False,0 1 3 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,31,zero,False,5 8 13 14,False,True,True,1.0,0.0,0.0
+MLP_S,4,31,mean,False,0 11 13 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,31,typical,False,0 1 4 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,31,approved_mean,False,0 11 13 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,31,approved_medoid,False,0 6 13 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,965,zero,False,0 1 2 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,965,mean,False,0 1 2 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,965,typical,False,0 1 8 12,True,True,True,1.0,1.0,0.0
+MLP_S,4,965,approved_mean,False,0 1 2 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,965,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,4,zero,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,4,mean,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,4,typical,False,0 4 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,4,approved_mean,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,4,approved_medoid,False,0 10 14 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,925,zero,False,0 2 3 5,True,True,True,0.0,0.0,0.0
+MLP_S,4,925,mean,False,0 2 3 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,925,typical,False,0 2 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,925,approved_mean,False,0 2 3 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,925,approved_medoid,False,0 2 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,804,zero,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,804,mean,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,804,typical,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,804,approved_mean,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,804,approved_medoid,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,885,zero,False,0 2 3 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,885,mean,False,0 2 3 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,885,typical,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,885,approved_mean,False,0 2 3 5,True,True,True,0.0,0.0,0.0
+MLP_S,4,885,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,813,zero,False,0 1 2 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,813,mean,False,0 1 2 5,True,True,True,0.0,0.0,0.0
+MLP_S,4,813,typical,False,0 1 3 4,True,True,True,0.0,0.0,0.0
+MLP_S,4,813,approved_mean,False,0 1 2 5,True,True,True,0.0,0.0,0.0
+MLP_S,4,813,approved_medoid,False,0 1 3 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,431,zero,False,4 9 13 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,431,mean,False,0 4 9 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,431,typical,False,0 4 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,431,approved_mean,False,0 4 9 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,431,approved_medoid,False,0 4 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,236,zero,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,236,mean,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,236,typical,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,236,approved_mean,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,236,approved_medoid,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,775,zero,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,775,mean,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,775,typical,False,0 3 7 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,775,approved_mean,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,775,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,174,zero,False,0 3 15 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,174,mean,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,174,typical,False,0 3 4 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,174,approved_mean,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,174,approved_medoid,False,0 3 15 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,116,zero,False,0 4 8 16,True,True,True,1.0,0.0,0.0
+MLP_S,4,116,mean,False,0 4 8 16,True,True,True,1.0,0.0,0.0
+MLP_S,4,116,typical,False,0 4 8 16,True,True,True,1.0,0.0,0.0
+MLP_S,4,116,approved_mean,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,116,approved_medoid,False,0 4 8 16,True,True,True,1.0,0.0,0.0
+MLP_S,4,658,zero,False,2 8 11 13,False,True,True,1.0,0.0,0.0
+MLP_S,4,658,mean,False,0 2 6 17,False,True,True,0.0,0.0,0.0
+MLP_S,4,658,typical,False,0 4 8 15,True,True,True,1.0,0.0,0.0
+MLP_S,4,658,approved_mean,False,0 2 6 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,658,approved_medoid,False,0 6 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,919,zero,False,0 2 14 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,919,mean,False,0 2 5 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,919,typical,False,0 1 14 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,919,approved_mean,False,0 2 5 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,919,approved_medoid,False,0 1 14 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,343,zero,False,0 9 13 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,343,mean,False,0 9 13 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,343,typical,False,0 4 9 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,343,approved_mean,False,0 9 13 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,343,approved_medoid,False,0 9 13 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,878,zero,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+MLP_S,4,878,mean,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+MLP_S,4,878,typical,False,0 11 12 16,True,True,True,0.0,1.0,0.0
+MLP_S,4,878,approved_mean,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+MLP_S,4,878,approved_medoid,False,0 11 12 16,True,True,True,0.0,1.0,0.0
+MLP_S,4,915,zero,False,0 2 4 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,915,mean,False,0 2 4 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,915,typical,False,0 2 4 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,915,approved_mean,False,0 2 4 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,915,approved_medoid,False,0 2 4 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,924,zero,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,924,mean,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,924,typical,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,924,approved_mean,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,924,approved_medoid,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,639,zero,False,0 5 10 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,639,mean,False,0 5 10 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,639,typical,False,0 10 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,639,approved_mean,False,0 5 10 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,639,approved_medoid,False,0 11 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,491,zero,False,0 2 4 10,False,True,True,0.0,0.0,0.0
+MLP_S,4,491,mean,False,0 2 4 10,False,True,True,0.0,0.0,0.0
+MLP_S,4,491,typical,False,0 1 4 10,False,True,True,0.0,0.0,0.0
+MLP_S,4,491,approved_mean,False,0 2 4 10,False,True,True,0.0,0.0,0.0
+MLP_S,4,491,approved_medoid,False,0 1 4 10,False,True,True,0.0,0.0,0.0
+MLP_S,4,507,zero,False,0 2 3 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,507,mean,False,0 2 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,507,typical,False,0 3 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,507,approved_mean,False,0 2 4 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,507,approved_medoid,False,0 2 3 6,True,True,True,0.0,0.0,0.0
+MLP_S,4,741,zero,False,0 2 12 13,True,True,True,0.0,1.0,0.0
+MLP_S,4,741,mean,False,0 2 12 13,True,True,True,0.0,1.0,0.0
+MLP_S,4,741,typical,False,0 2 12 13,True,True,True,0.0,1.0,0.0
+MLP_S,4,741,approved_mean,False,0 2 12 13,True,True,True,0.0,1.0,0.0
+MLP_S,4,741,approved_medoid,False,0 2 13 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,359,zero,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,359,mean,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,359,typical,False,0 1 8 14,True,True,True,1.0,0.0,0.0
+MLP_S,4,359,approved_mean,False,0 1 5 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,359,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,986,zero,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,986,mean,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,986,typical,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,986,approved_mean,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,986,approved_medoid,False,1 2 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,771,zero,False,3 4 5 8,False,True,True,1.0,0.0,0.0
+MLP_S,4,771,mean,False,0 4 5 17,False,True,True,0.0,0.0,0.0
+MLP_S,4,771,typical,False,0 1 4 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,771,approved_mean,False,0 4 5 17,False,True,True,0.0,0.0,0.0
+MLP_S,4,771,approved_medoid,False,0 1 4 6,False,True,True,0.0,0.0,0.0
+MLP_S,4,668,zero,False,0 3 4 9,True,True,True,0.0,0.0,0.0
+MLP_S,4,668,mean,False,0 3 4 9,True,True,True,0.0,0.0,0.0
+MLP_S,4,668,typical,False,0 3 9 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,668,approved_mean,False,0 3 4 9,True,True,True,0.0,0.0,0.0
+MLP_S,4,668,approved_medoid,False,0 3 9 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,432,zero,False,0 6 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,432,mean,False,0 6 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,432,typical,False,0 11 14 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,432,approved_mean,False,0 6 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,432,approved_medoid,False,0 11 14 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,487,zero,False,3 9 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,487,mean,False,3 9 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,487,typical,False,3 9 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,487,approved_mean,False,3 9 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,487,approved_medoid,False,3 9 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,68,zero,False,3 5 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,68,mean,False,3 5 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,68,typical,False,3 11 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,68,approved_mean,False,3 5 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,68,approved_medoid,False,3 11 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,285,zero,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,285,mean,False,0 3 4 5,True,True,True,0.0,0.0,0.0
+MLP_S,4,285,typical,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,285,approved_mean,False,0 3 4 5,True,True,True,0.0,0.0,0.0
+MLP_S,4,285,approved_medoid,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,304,zero,False,1 3 4 11,True,True,True,0.0,0.0,0.0
+MLP_S,4,304,mean,False,1 4 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,304,typical,False,3 4 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,304,approved_mean,False,1 3 4 11,True,True,True,0.0,0.0,0.0
+MLP_S,4,304,approved_medoid,False,3 4 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,711,zero,False,0 2 3 10,True,True,True,0.0,0.0,0.0
+MLP_S,4,711,mean,False,0 2 3 10,True,True,True,0.0,0.0,0.0
+MLP_S,4,711,typical,False,0 2 7 10,True,True,True,0.0,0.0,0.0
+MLP_S,4,711,approved_mean,False,0 2 3 10,True,True,True,0.0,0.0,0.0
+MLP_S,4,711,approved_medoid,False,0 2 10 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,36,zero,False,3 11 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,36,mean,False,3 11 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,36,typical,False,3 11 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,36,approved_mean,False,3 11 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,36,approved_medoid,False,3 11 13 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,152,zero,False,1 2 4 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,152,mean,False,1 2 4 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,152,typical,False,0 1 4 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,152,approved_mean,False,1 2 4 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,152,approved_medoid,False,0 1 12 18,True,True,True,0.0,1.0,0.0
+MLP_S,4,656,zero,False,0 3 13 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,656,mean,False,0 3 13 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,656,typical,False,0 3 13 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,656,approved_mean,False,0 3 13 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,656,approved_medoid,False,0 13 17 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,189,zero,False,2 6 8 11,False,True,True,1.0,0.0,0.0
+MLP_S,4,189,mean,False,0 2 6 17,False,True,True,0.0,0.0,0.0
+MLP_S,4,189,typical,False,0 2 13 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,189,approved_mean,False,0 2 6 17,True,True,True,0.0,0.0,0.0
+MLP_S,4,189,approved_medoid,False,0 2 6 15,True,True,True,0.0,0.0,0.0
+MLP_S,4,630,zero,False,0 8 12 16,True,True,True,1.0,1.0,0.0
+MLP_S,4,630,mean,False,0 5 8 12,True,True,True,1.0,1.0,0.0
+MLP_S,4,630,typical,False,0 4 8 12,True,True,True,1.0,1.0,0.0
+MLP_S,4,630,approved_mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,630,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_S,4,142,zero,False,0 2 5 16,True,True,True,0.0,0.0,0.0
+MLP_S,4,142,mean,False,0 2 5 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,142,typical,False,0 1 4 12,True,True,True,0.0,1.0,0.0
+MLP_S,4,142,approved_mean,False,0 1 2 5,True,True,True,0.0,0.0,0.0
+MLP_S,4,142,approved_medoid,False,0 1 6 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,959,zero,False,0 11 14 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,959,mean,False,0 11 14 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,959,typical,False,0 1 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,959,approved_mean,False,0 2 11 14,True,True,True,0.0,0.0,0.0
+MLP_S,4,959,approved_medoid,False,0 11 14 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,648,zero,False,1 3 13 18,False,True,True,0.0,0.0,0.0
+MLP_S,4,648,mean,False,1 3 13 18,False,True,True,0.0,0.0,0.0
+MLP_S,4,648,typical,False,1 3 11 13,True,True,True,0.0,0.0,0.0
+MLP_S,4,648,approved_mean,False,1 3 13 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,648,approved_medoid,False,3 10 13 18,True,True,True,0.0,0.0,0.0
+MLP_S,4,341,zero,False,0 3 8 12,True,True,True,1.0,1.0,0.0
+MLP_S,4,341,mean,False,0 8 12 18,True,True,True,1.0,1.0,0.0
+MLP_S,4,341,typical,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_S,4,341,approved_mean,False,0 2 8 12,True,True,True,1.0,1.0,0.0
+MLP_S,4,341,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,2,569,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,569,mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,569,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,569,approved_mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,569,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,166,zero,False,0 19,False,True,True,0.0,0.0,1.0
+MLP_M,2,166,mean,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,166,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,166,approved_mean,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,166,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_M,2,79,zero,False,5 18,False,True,True,0.0,0.0,0.0
+MLP_M,2,79,mean,False,0 1,False,True,True,0.0,0.0,0.0
+MLP_M,2,79,typical,False,0 8,True,False,True,1.0,0.0,0.0
+MLP_M,2,79,approved_mean,False,0 1,True,False,True,0.0,0.0,0.0
+MLP_M,2,79,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,360,zero,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_M,2,360,mean,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_M,2,360,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,360,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,360,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,964,zero,False,0 19,False,True,True,0.0,0.0,1.0
+MLP_M,2,964,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,964,typical,False,0 3,True,False,True,0.0,0.0,0.0
+MLP_M,2,964,approved_mean,False,0 3,True,False,True,0.0,0.0,0.0
+MLP_M,2,964,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_M,2,125,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,125,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,125,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,125,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,125,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,158,zero,False,3 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,158,mean,False,3 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,158,typical,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,158,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,158,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,284,zero,False,3 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,284,mean,False,3 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,284,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,284,approved_mean,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,284,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,31,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,31,mean,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,31,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,31,approved_mean,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,31,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,4,zero,False,0 15,False,True,True,0.0,0.0,0.0
+MLP_M,2,4,mean,False,0 15,False,True,True,0.0,0.0,0.0
+MLP_M,2,4,typical,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,4,approved_mean,False,0 15,False,True,True,0.0,0.0,0.0
+MLP_M,2,4,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,925,zero,False,2 3,False,True,True,0.0,0.0,0.0
+MLP_M,2,925,mean,False,0 3,False,True,True,0.0,0.0,0.0
+MLP_M,2,925,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,925,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,925,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,885,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,885,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,885,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,885,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,885,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,813,zero,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,813,mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,813,typical,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,813,approved_mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,813,approved_medoid,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,431,zero,False,4 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,431,mean,False,4 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,431,typical,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,431,approved_mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_M,2,431,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,775,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,775,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,775,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,775,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,775,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,174,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,174,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,174,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,174,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,174,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,658,zero,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_M,2,658,mean,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_M,2,658,typical,False,0 8,True,False,True,1.0,0.0,0.0
+MLP_M,2,658,approved_mean,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_M,2,658,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,919,zero,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_M,2,919,mean,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_M,2,919,typical,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_M,2,919,approved_mean,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_M,2,919,approved_medoid,False,0 14,True,True,True,0.0,0.0,0.0
+MLP_M,2,343,zero,False,0 9,True,True,True,0.0,0.0,0.0
+MLP_M,2,343,mean,False,0 9,True,True,True,0.0,0.0,0.0
+MLP_M,2,343,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,343,approved_mean,False,0 9,True,True,True,0.0,0.0,0.0
+MLP_M,2,343,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,878,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,878,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,878,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,878,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,878,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,617,zero,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,617,mean,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,617,typical,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,617,approved_mean,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,617,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,924,zero,False,4 8,False,True,True,1.0,0.0,0.0
+MLP_M,2,924,mean,False,4 8,False,True,True,1.0,0.0,0.0
+MLP_M,2,924,typical,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_M,2,924,approved_mean,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_M,2,924,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,491,zero,False,2 5,False,True,True,0.0,0.0,0.0
+MLP_M,2,491,mean,False,2 4,False,True,True,0.0,0.0,0.0
+MLP_M,2,491,typical,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,491,approved_mean,False,0 2,False,True,True,0.0,0.0,0.0
+MLP_M,2,491,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,741,zero,False,2 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,741,mean,False,2 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,741,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,741,approved_mean,False,2 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,741,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,359,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,359,mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,359,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,359,approved_mean,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,359,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_M,2,986,zero,False,1 2,False,True,True,0.0,0.0,0.0
+MLP_M,2,986,mean,False,1 8,False,True,True,1.0,0.0,0.0
+MLP_M,2,986,typical,False,1 8,False,False,True,1.0,0.0,0.0
+MLP_M,2,986,approved_mean,False,1 8,False,True,True,1.0,0.0,0.0
+MLP_M,2,986,approved_medoid,False,1 8,False,False,True,1.0,0.0,0.0
+MLP_M,2,771,zero,False,3 5,False,True,True,0.0,0.0,0.0
+MLP_M,2,771,mean,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_M,2,771,typical,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,771,approved_mean,False,0 4,False,True,True,0.0,0.0,0.0
+MLP_M,2,771,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,663,zero,False,6 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,663,mean,False,6 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,663,typical,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,663,approved_mean,False,6 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,663,approved_medoid,False,0 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,668,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,668,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,668,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,668,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,668,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,487,zero,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_M,2,487,mean,False,3 11,True,True,True,0.0,0.0,0.0
+MLP_M,2,487,typical,False,3 11,True,False,True,0.0,0.0,0.0
+MLP_M,2,487,approved_mean,False,3 11,True,False,True,0.0,0.0,0.0
+MLP_M,2,487,approved_medoid,False,3 11,True,False,True,0.0,0.0,0.0
+MLP_M,2,68,zero,False,3 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,68,mean,False,3 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,68,typical,False,3 13,True,False,True,0.0,0.0,0.0
+MLP_M,2,68,approved_mean,False,3 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,68,approved_medoid,False,3 13,True,False,True,0.0,0.0,0.0
+MLP_M,2,850,zero,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,850,mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,850,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,850,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,850,approved_medoid,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,285,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,285,mean,False,0 4,True,True,True,0.0,0.0,0.0
+MLP_M,2,285,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,285,approved_mean,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,285,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,711,zero,False,3 11,False,True,True,0.0,0.0,0.0
+MLP_M,2,711,mean,False,0 3,False,True,True,0.0,0.0,0.0
+MLP_M,2,711,typical,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,711,approved_mean,False,0 3,True,True,True,0.0,0.0,0.0
+MLP_M,2,711,approved_medoid,False,0 10,False,False,True,0.0,0.0,0.0
+MLP_M,2,656,zero,False,3 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,656,mean,False,3 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,656,typical,False,3 13,True,False,True,0.0,0.0,0.0
+MLP_M,2,656,approved_mean,False,3 13,True,True,True,0.0,0.0,0.0
+MLP_M,2,656,approved_medoid,False,3 13,True,False,True,0.0,0.0,0.0
+MLP_M,2,189,zero,False,2 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,189,mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_M,2,189,typical,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,189,approved_mean,False,0 2,True,True,True,0.0,0.0,0.0
+MLP_M,2,189,approved_medoid,False,0 15,True,True,True,0.0,0.0,0.0
+MLP_M,2,630,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,630,mean,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,630,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,630,approved_mean,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,630,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,142,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,142,mean,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,142,typical,False,0 1,True,True,True,0.0,0.0,0.0
+MLP_M,2,142,approved_mean,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,142,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_M,2,959,zero,False,11 14,True,True,True,0.0,0.0,0.0
+MLP_M,2,959,mean,False,11 14,True,True,True,0.0,0.0,0.0
+MLP_M,2,959,typical,False,0 11,True,False,True,0.0,0.0,0.0
+MLP_M,2,959,approved_mean,False,0 11,True,True,True,0.0,0.0,0.0
+MLP_M,2,959,approved_medoid,False,0 18,True,True,True,0.0,0.0,0.0
+MLP_M,2,648,zero,False,5 7,False,True,True,0.0,0.0,0.0
+MLP_M,2,648,mean,False,7 13,False,True,True,0.0,0.0,0.0
+MLP_M,2,648,typical,False,7 13,True,False,True,0.0,0.0,0.0
+MLP_M,2,648,approved_mean,False,7 13,False,False,True,0.0,0.0,0.0
+MLP_M,2,648,approved_medoid,False,13 18,True,False,True,0.0,0.0,0.0
+MLP_M,2,341,zero,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,341,mean,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,341,typical,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,2,341,approved_mean,False,0 5,True,True,True,0.0,0.0,0.0
+MLP_M,2,341,approved_medoid,False,0 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,569,zero,False,0 1 5 16,True,True,True,0.0,0.0,0.0
+MLP_M,4,569,mean,False,0 1 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,569,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,569,approved_mean,False,0 1 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,569,approved_medoid,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,166,zero,False,0 8 16 19,True,True,True,1.0,0.0,1.0
+MLP_M,4,166,mean,False,0 2 6 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,166,typical,False,0 6 7 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,166,approved_mean,False,0 2 6 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,166,approved_medoid,False,0 6 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,79,zero,False,0 1 5 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,79,mean,False,0 1 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,79,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,79,approved_mean,False,0 1 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,79,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,360,zero,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,360,mean,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,360,typical,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,360,approved_mean,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,360,approved_medoid,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,964,zero,False,0 3 5 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,964,mean,False,0 3 6 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,964,typical,False,0 3 8 16,True,True,True,1.0,0.0,0.0
+MLP_M,4,964,approved_mean,False,0 2 3 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,964,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,125,zero,False,0 3 9 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,125,mean,False,0 3 12 18,True,True,True,0.0,1.0,0.0
+MLP_M,4,125,typical,False,0 3 10 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,125,approved_mean,False,0 3 12 18,True,True,True,0.0,1.0,0.0
+MLP_M,4,125,approved_medoid,False,0 3 15 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,158,zero,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,158,mean,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,158,typical,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,158,approved_mean,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,158,approved_medoid,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,284,zero,False,0 3 8 19,True,True,True,1.0,0.0,1.0
+MLP_M,4,284,mean,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,284,typical,False,0 1 3 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,284,approved_mean,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,284,approved_medoid,False,0 1 3 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,31,zero,False,0 5 16 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,31,mean,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,31,typical,False,0 1 4 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,31,approved_mean,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,31,approved_medoid,False,0 1 13 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,4,zero,False,0 5 15 16,True,True,True,0.0,0.0,0.0
+MLP_M,4,4,mean,False,0 10 12 15,True,True,True,0.0,1.0,0.0
+MLP_M,4,4,typical,False,0 11 12 15,True,True,True,0.0,1.0,0.0
+MLP_M,4,4,approved_mean,False,0 5 12 15,True,True,True,0.0,1.0,0.0
+MLP_M,4,4,approved_medoid,False,0 10 15 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,925,zero,False,0 2 3 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,925,mean,False,0 2 3 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,925,typical,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,925,approved_mean,False,0 2 3 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,925,approved_medoid,False,0 3 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,885,zero,False,0 2 3 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,885,mean,False,0 2 3 6,True,True,True,0.0,0.0,0.0
+MLP_M,4,885,typical,False,0 3 6 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,885,approved_mean,False,0 2 3 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,885,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,813,zero,False,0 1 5 16,True,True,True,0.0,0.0,0.0
+MLP_M,4,813,mean,False,0 1 2 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,813,typical,True,0 1 2 4,True,True,True,0.0,0.0,0.0
+MLP_M,4,813,approved_mean,False,0 1 2 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,813,approved_medoid,True,0 1 2 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,431,zero,False,4 5 9 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,431,mean,False,0 4 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,431,typical,False,0 4 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,431,approved_mean,False,0 4 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,431,approved_medoid,False,0 4 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,775,zero,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,775,mean,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,775,typical,False,0 3 8 14,True,True,True,1.0,0.0,0.0
+MLP_M,4,775,approved_mean,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,775,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,174,zero,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,174,mean,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,174,typical,False,0 3 6 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,174,approved_mean,False,0 3 5 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,174,approved_medoid,False,0 3 15 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,658,zero,False,0 2 5 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,658,mean,False,0 2 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,658,typical,False,0 1 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,658,approved_mean,False,0 2 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,658,approved_medoid,False,0 1 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,919,zero,False,0 2 5 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,919,mean,False,0 2 14 16,True,True,True,0.0,0.0,0.0
+MLP_M,4,919,typical,False,0 1 14 16,True,True,True,0.0,0.0,0.0
+MLP_M,4,919,approved_mean,False,0 2 5 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,919,approved_medoid,False,0 1 14 16,True,True,True,0.0,0.0,0.0
+MLP_M,4,343,zero,False,0 3 5 9,True,True,True,0.0,0.0,0.0
+MLP_M,4,343,mean,False,0 5 9 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,343,typical,False,0 3 9 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,343,approved_mean,False,0 5 9 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,343,approved_medoid,False,0 3 9 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,878,zero,False,0 3 5 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,878,mean,False,0 3 5 11,True,True,True,0.0,0.0,0.0
+MLP_M,4,878,typical,False,0 3 6 11,True,True,True,0.0,0.0,0.0
+MLP_M,4,878,approved_mean,False,0 2 3 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,878,approved_medoid,False,0 3 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,617,zero,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,617,mean,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,617,typical,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,617,approved_mean,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,617,approved_medoid,False,0 3 14 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,924,zero,False,2 4 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,924,mean,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,924,typical,False,0 4 8 13,True,True,True,1.0,0.0,0.0
+MLP_M,4,924,approved_mean,False,0 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,924,approved_medoid,False,0 4 8 13,True,True,True,1.0,0.0,0.0
+MLP_M,4,491,zero,False,2 4 5 15,False,True,True,0.0,0.0,0.0
+MLP_M,4,491,mean,False,0 2 4 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,491,typical,False,0 4 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,491,approved_mean,False,0 2 4 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,491,approved_medoid,False,0 8 11 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,741,zero,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,741,mean,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,741,typical,False,0 2 7 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,741,approved_mean,False,0 2 5 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,741,approved_medoid,False,0 2 13 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,359,zero,False,0 1 5 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,359,mean,False,0 1 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,359,typical,False,0 1 8 14,True,True,True,1.0,0.0,0.0
+MLP_M,4,359,approved_mean,False,0 1 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,359,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,986,zero,False,1 2 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,986,mean,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,986,typical,False,1 4 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,986,approved_mean,False,1 2 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,986,approved_medoid,False,0 1 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,771,zero,False,0 3 4 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,771,mean,False,0 3 4 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,771,typical,False,0 4 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,771,approved_mean,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,771,approved_medoid,False,0 1 8 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,663,zero,False,0 6 10 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,663,mean,False,0 6 10 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,663,typical,False,0 6 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,663,approved_mean,False,0 6 10 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,663,approved_medoid,False,0 6 13 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,668,zero,False,0 3 9 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,668,mean,False,0 3 9 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,668,typical,False,0 3 4 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,668,approved_mean,False,0 3 9 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,668,approved_medoid,False,0 3 9 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,487,zero,False,3 9 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,487,mean,False,3 9 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,487,typical,False,3 8 11 14,True,True,True,1.0,0.0,0.0
+MLP_M,4,487,approved_mean,False,3 9 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,487,approved_medoid,False,3 8 11 14,True,True,True,1.0,0.0,0.0
+MLP_M,4,68,zero,False,3 5 11 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,68,mean,False,3 5 11 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,68,typical,False,1 3 11 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,68,approved_mean,False,3 5 11 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,68,approved_medoid,False,1 3 11 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,850,zero,False,0 3 13 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,850,mean,False,0 3 13 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,850,typical,False,0 3 13 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,850,approved_mean,False,0 3 13 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,850,approved_medoid,False,0 3 13 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,285,zero,False,0 3 4 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,285,mean,False,0 3 4 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,285,typical,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,285,approved_mean,False,0 3 4 5,True,True,True,0.0,0.0,0.0
+MLP_M,4,285,approved_medoid,False,0 3 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,711,zero,False,2 3 11 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,711,mean,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+MLP_M,4,711,typical,False,0 3 8 11,True,True,True,1.0,0.0,0.0
+MLP_M,4,711,approved_mean,False,0 2 3 11,True,True,True,0.0,0.0,0.0
+MLP_M,4,711,approved_medoid,False,0 3 8 10,True,True,True,1.0,0.0,0.0
+MLP_M,4,656,zero,False,3 5 13 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,656,mean,False,3 6 7 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,656,typical,False,0 3 7 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,656,approved_mean,False,0 3 7 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,656,approved_medoid,False,0 3 13 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,189,zero,False,2 5 10 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,189,mean,False,0 2 10 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,189,typical,False,0 8 13 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,189,approved_mean,False,0 2 10 15,True,True,True,0.0,0.0,0.0
+MLP_M,4,189,approved_medoid,False,0 8 10 15,True,True,True,1.0,0.0,0.0
+MLP_M,4,630,zero,False,0 5 8 16,True,True,True,1.0,0.0,0.0
+MLP_M,4,630,mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,630,typical,False,0 1 4 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,630,approved_mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,630,approved_medoid,False,0 1 8 18,True,True,True,1.0,0.0,0.0
+MLP_M,4,142,zero,False,0 2 5 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,142,mean,False,0 2 5 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,142,typical,False,0 1 4 12,True,True,True,0.0,1.0,0.0
+MLP_M,4,142,approved_mean,False,0 2 5 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,142,approved_medoid,False,0 1 12 18,True,True,True,0.0,1.0,0.0
+MLP_M,4,959,zero,False,11 14 18 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,959,mean,False,0 11 14 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,959,typical,False,0 1 11 14,True,True,True,0.0,0.0,0.0
+MLP_M,4,959,approved_mean,False,0 11 14 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,959,approved_medoid,False,0 11 14 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,648,zero,False,3 5 7 19,True,True,True,0.0,0.0,1.0
+MLP_M,4,648,mean,False,5 7 11 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,648,typical,False,0 7 11 13,True,False,True,0.0,0.0,0.0
+MLP_M,4,648,approved_mean,False,5 7 11 13,True,True,True,0.0,0.0,0.0
+MLP_M,4,648,approved_medoid,False,7 11 13 18,True,True,True,0.0,0.0,0.0
+MLP_M,4,341,zero,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,341,mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,341,typical,False,0 3 8 14,True,True,True,1.0,0.0,0.0
+MLP_M,4,341,approved_mean,False,0 2 5 8,True,True,True,1.0,0.0,0.0
+MLP_M,4,341,approved_medoid,False,0 3 8 18,True,True,True,1.0,0.0,0.0

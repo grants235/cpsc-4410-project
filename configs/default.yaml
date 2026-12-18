@@ -1,0 +1,15 @@
+dataset: credit-g
+seed: 0
+k: 4
+ks: [2, 4]
+tau_c: 0.5
+tau_s: 0.0
+c1_mode: margin
+L: 128
+models: {LogReg: 0, MLP_S: 16, MLP_M: 64}
+baselines: [zero, mean, typical, approved_mean, approved_medoid]
+epochs: 300
+patience: 20
+lr: 0.01
+candidates: 2000
+tolerance: 0.05

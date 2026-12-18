@@ -1,0 +1,194 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype,url}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Proving an Explanation Faithful in Zero Knowledge},pdfauthor={Grant Shanklin}}
+\newcommand{\reset}[1]{x_{#1\leftarrow b}}
+\setlength{\textfloatsep}{5pt plus 1pt minus 2pt}
+\setlength{\intextsep}{5pt plus 1pt minus 2pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{0pt}
+\setlength{\abovedisplayskip}{4pt}
+\setlength{\belowdisplayskip}{4pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{2pt}
+\addtolength{\textheight}{0.5in}
+\title{Proving an Explanation Faithful in Zero Knowledge}
+\author{\IEEEauthorblockN{Grant Shanklin}}
+\makeatletter\let\readrows\@@input\makeatother
+\begin{document}
+\maketitle
+\setcounter{topnumber}{1}
+
+\begin{abstract}
+Verifying that an explanation is faithful to a machine learning model generally requires access to the model itself. We develop a system that lets a model owner prove in zero knowledge that a reported explanation satisfies three criteria for faithfulness, committing in advance to the model and the reference values used to measure each feature's effect. We implement the system using Halo2 and evaluate it on explanations of credit denials; across three models, proofs stay under 60~KB and verify in under a second. We further find that a lender free to choose its own reference values can systematically omit a sensitive attribute while satisfying all three criteria; prescribing a public reference profile instead reduces such omissions from 45 of 48 cases to one.
+\end{abstract}
+
+\section{Introduction}
+
+An explanation of a model's decision is \emph{faithful} to the extent that it accurately describes how the model arrived at that decision. If an explanation names the features most responsible for a decision, its faithfulness depends on whether those features actually had the greatest influence on the outcome. How can the person receiving such an explanation check whether it is faithful?
+
+Knowing the input to the model and the decision it returned is generally insufficient. Two models can assign exactly the same score to an input while relying on entirely different features. To distinguish between them, we might ask how each would have scored that input had one of its features taken a different value.
+
+Suppose the explanation purports to identify the features that most lowered a person's score. To measure how much a feature lowered the score, we first need to specify what value it is being compared with. We call this alternative the \emph{reference value}. We can then replace each feature in turn with its reference value and measure how much the score rises. We must do this even for features the explanation leaves out, since any one of them might have had a greater effect than the features it names.
+
+Checking a single explanation this way requires evaluating the model at a series of inputs the person seeking the explanation never submitted. When the model is confidential, granting this access can disclose a great deal about the model itself, in some cases enough to reconstruct it~\cite{extraction}. The owner could perform the checks privately, but the recipient would then have to trust the very party that supplied the explanation to certify its accuracy.
+
+We use a zero-knowledge proof to resolve this difficulty. The model owner acts as the \emph{prover} and the recipient as the \emph{verifier}. We express the model evaluations and the comparisons between their results as an arithmetic circuit. The owner can then prove that the explanation passes these checks without revealing the model's weights or the scores assigned to the modified inputs.
+
+A proof that \emph{some} model supports the explanation would leave the owner free to substitute a different model when generating the proof. Even with the model fixed, the owner could change the reference values to favor a particular explanation. We therefore require the owner to commit to both in advance. Each proof must show that the model and reference values used in the circuit match that commitment.
+
+We implement and evaluate the protocol in consumer lending. When a lender denies credit, its statement of reasons must identify the principal reasons for the denial~\cite{regb}. Our program lets the lender prove to the applicant that the reasons listed in the notice satisfy three criteria for faithfulness.
+
+\section{Verifiable Explanation Faithfulness}
+
+\subsection{Faithfulness criteria}
+\label{sec:criteria}
+
+The lender denies application $x$ if its score $s(x)$ is negative. A reference profile $b$ contains one value for each of the $A$ attributes. We write $\reset{j}$ for $x$ with attribute $j$ set to its reference value. We define the effect of attribute $j$ as
+\[
+\delta_j = s(\reset{j}) - s(x).
+\]
+A positive effect means that replacing the applicant's value with the reference value would have raised the score.
+
+On denial, the lender reports a set $R$ of $k$ attributes as reasons. We write $\bar R$ for the remaining attributes and require $R$ to satisfy three conditions, C1--C3.
+\begin{align}
+s(\reset{R}) - s(x) &\geq \tau, \label{eq:c1}\\
+s(\reset{\bar R}) &< 0, \label{eq:c2}\\
+\min_{i\in R}\delta_i &\geq \max\Big\{0,\ \max_{j\notin R}\delta_j\Big\}. \label{eq:c3}
+\end{align}
+C1 requires that resetting the reported attributes together raise the score by at least $\tau$. We set $\tau=0.5$ logits in our experiments. C2 requires that the applicant still be denied when all unreported attributes take their reference values. Under C3, every reported effect must be nonnegative and at least as large as every unreported effect.
+
+For example, if the reference age equals the applicant's age, age has zero measured effect even if the model relies heavily on it.
+
+Our criteria build on Shanklin, N\v{e}me\v{c}ek, and Biega~\cite{faith}. ExpProof~\cite{expproof} verifies that a variant of LIME ran correctly. We verify properties of the reported reasons directly, regardless of how the lender selected them.
+
+\subsection{Commitment and verification protocol}
+\label{sec:commit}
+
+The lender's private witness consists of the model weights $W$ and the reference profile $b$. Before receiving applications, the lender publishes a digest $c=H(W,b)$, the circuit settings, and a verification key (Fig.~\ref{fig:protocol}).
+
+\begin{figure}[t]
+\centering
+\IfFileExists{protocol.tex}{\input{protocol.tex}}{\includegraphics[width=\linewidth]{protocol.pdf}}
+\caption{The protocol. The lender publishes one digest for all applications. Each applicant verifies a separate proof.}
+\label{fig:protocol}
+\end{figure}
+
+For each denial, the public inputs include the application $x$, reported reasons $R$, and digest $c$. Write $s_W$ for the score computed with weights $W$ and $C_i$ for condition $i$ above. The lender proves that the same private $W$ and $b$ satisfy
+\[
+ H(W,b)=c,\quad s_W(x)<0,\quad \bigwedge_{i=1}^3 C_i(W,b,x,R).
+\]
+The applicant verifies the proof and checks that its public inputs match the application, the reasons in the notice, and the previously published digest. The applicant accepts only if the circuit reports a denial and all three criteria pass.
+
+This binds the lender to whichever $b$ it chose, not to any particular $b$. If a regulator prescribes $b^*$ instead, it need not be hidden: the circuit takes it as a public input, the lender commits to $W$ alone via $H(W)=c$, and the verifier checks the proof's public field against $b^*$ directly. We implement and test both variants.
+
+Section~\ref{sec:gaming} examines how the choice of $b$ affects what the lender can hide: we compare several literature-standard statistics with a lender who searches in advance for whichever single committed reference best conceals a given attribute. We hold $W$ fixed in all experiments.
+
+\subsection{Circuit implementation}
+\label{sec:circuit}
+
+We use EZKL~\cite{ezkl} to compile a PyTorch module into a Halo2 circuit with KZG polynomial commitments. This choice gives us a universal, updatable reference string and succinct proofs.
+
+Checking C1--C3 requires $A+3$ model evaluations. We score the original application, the two joint resets in C1 and C2, and one reset per attribute for C3. We batch these inputs in a single forward pass.
+
+We chose C3 in part because verifying a proposed top-$k$ set requires no sorting. We compare the smallest reported effect with the largest unreported effect. Let $m_i$ indicate membership in $R$, and let $L$ exceed the difference between the largest and smallest possible effects. We compute the minimum using a masked maximum.
+\[
+\min_{i\in R}\delta_i = -\max_i\{-\delta_i-(1-m_i)L\}.
+\]
+The penalty excludes unreported attributes, allowing a single \texttt{ReduceMax} to compute the minimum. We similarly compute $\max_{j\notin R}\delta_j$ as $\max_i\{\delta_i-m_i L\}$.
+
+The circuit outputs the decision and pass or fail bits. Zero knowledge limits what the proof reveals beyond these public outputs. Section~\ref{sec:disclosure} examines what an applicant can infer from the outputs themselves.
+\section{Evaluation}
+
+\subsection{Experimental setup}
+\label{sec:setup}
+
+We split the German Credit dataset~\cite{credit} into 700 training, 150 validation, and 150 test applications. We fit a logistic regression and two neural networks with hidden widths of 16 and 64. For each model, we set the decision threshold to approve 70\% of validation applications. A notice lists $k=4$ of the $A=20$ attributes.
+
+\subsection{Strategic selection of reference profiles}
+\label{sec:gaming}
+
+We test personal status and age separately. A case is \emph{affected} if the target appears among the reasons under the training-mean profile. An omission counts only if the revised reasons satisfy C1--C3.
+
+We searched 2{,}000 candidate profiles comprising training applications, midpoints of approved pairs, and synthetic profiles, and kept whichever single profile, committed in advance, maximized omissions over all affected cases. We selected and evaluated profiles on the same applications.
+
+We also pool five literature-standard references: the training mean, the zero vector, the median or mode of each attribute, the mean among approved applicants, and the nearest approved applicant. The target appears by construction under the training mean. A sixth reference, the 75th percentile of each attribute among approved applicants, is reported on its own; we tried this family because a high quantile is less likely than the mean to coincide with an applicant's own value, which is what lets an attribute's effect vanish.
+
+\begin{table}[t]
+\centering
+\caption{Omissions satisfying C1--C3, by how the committed reference is chosen.}
+\label{tab:gaming}
+\begin{tabular}{lcc}
+\toprule
+Reference & Personal status & Age \\
+\midrule
+Five standard references (pooled) & 5\% (12/240) & 40\% (18/45) \\
+75th pct. among approved & 2\% (1/48) & 0\% (0/9) \\
+Worst single reference found & 94\% (45/48) & 100\% (9/9) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Searching for the single worst reference to commit to let the lender omit personal status in 45 of 48 cases and age in all nine (Table~\ref{tab:gaming}). A fixed, public reference instead -- the 75th percentile among approved applicants -- cut personal-status omissions to one case and eliminated age omissions. It also raised the share of genuinely denied applicants for whom some top-$k$ set satisfies C1--C3 at all, from 90\% under the training mean to 97\%.
+
+\subsection{Verification and numerical fidelity}
+\label{sec:verification}
+
+\emph{Verification.} We tested eight types of invalid submissions. We changed the model or reference after commitment, supplied an invalid subset or one with the wrong ranking, changed the decision, replayed another applicant's proof, or corrupted the proof or its output. The verifier rejected all 800 attempts. It accepted every honest proof we generated. Soundness relies on the underlying Halo2 proof system, the binding property of the commitments, and an honestly generated reference string.
+
+\emph{Numerical fidelity.} For each of 600 combinations of applicant, regime, and model, we compared five circuit outputs with a float64 reference. We checked the decision, the results of C1 and C2, and the two comparisons required by C3. All 3{,}000 outputs agreed with the reference.
+
+Among 1{,}800 continuous checks, the smallest nonzero margin was 0.0023 logits, about 40 times the fixed-point quantization step of $2^{-14}\approx 6\times10^{-5}$. Rounding errors can accumulate across operations, so this step size alone cannot bound the total error.
+\subsection{Information disclosure and model extraction}
+\label{sec:disclosure}
+
+How accurately can a recipient reproduce the lender's decisions from denial notices? We used the 200 lowest-scoring applications in the training and validation sets and measured agreement on the held-out test set.
+
+For logistic regression, we first considered a recipient with direct access to the scores needed to evaluate C1--C3. We used those scores to estimate the model's weights by least squares. The resulting model reproduced 98.7\% of held-out decisions.
+
+For the width-16 network, we trained a surrogate network under each of four reporting schemes (Fig.~\ref{fig:disclosure}). We compared direct access to scores with three alternatives. The first reports the signed margin of each check, which records how far the check falls above or below its threshold. The second adds the identifiers of the reported attributes. The third, used in our protocol, pairs those identifiers with pass or fail bits.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{disclosure.pdf}
+\caption{Surrogate agreement with the width-16 network on held-out applicants, by reporting scheme and number of denial notices.}
+\label{fig:disclosure}
+\end{figure}
+
+At 200 notices, agreement reached 93\% with direct queries and 91\% with signed margins. With identifiers and bits, agreement was 33\%, the test set's denial rate. Every training example was a denial, and this surrogate learned to predict denial for every applicant. Always predicting approval would yield about 67\% agreement. Our experiment leaves open how much a recipient could learn by exploiting the identities of the reported attributes.
+
+\subsection{Proving and verification costs}
+
+For logistic regression, proving the decision alone took 1.2 seconds. Checking all three criteria raised the median proving time to 18 seconds, a fifteen-fold increase (Fig.~\ref{fig:cost}). For the width-64 network, the decision alone took 33 seconds and the three checks added about 80\%. Checking the reasons thus accounted for a smaller share of the total proving time on the larger network.
+
+Figure~\ref{fig:cost} also shows an optional configuration, C4, which discloses the selected attribution values and a completeness diagnostic at the cost of one additional model evaluation. Across all three models, proofs were under 60~KB and verified in well under a second.
+
+Publishing $b^*$ as a public input instead of hashing it with $W$ added about 8.6~KB to the proof, the published field itself. Proving time tracked circuit size: unchanged for the two networks, and roughly halved for logistic regression, whose circuit needed one fewer $\log_2$ row (17 vs.\ 18). We measured this with the approved-mean neighbor as $b^*$, not the 75th-percentile reference of Section~\ref{sec:gaming}; we expect the same cost for any fixed reference, but have not confirmed it.
+\begin{figure}[t]
+\centering
+\vspace*{7pt}\IfFileExists{cost-figure.tex}{\input{cost-figure.tex}}{\includegraphics[width=\linewidth]{cost.pdf}}\vspace*{7pt}
+\caption{Median proving time by model and configuration. C4 adds attribution values and a completeness diagnostic to C1--C3.}
+\label{fig:cost}
+\end{figure}
+
+\section{Discussion and Limitations}
+
+A lender free to choose its own reference can omit a particular attribute almost at will (Section~\ref{sec:gaming}). A public statistic such as the 75th percentile among approved applicants removes most, but not all, of this latitude -- one of 48 personal-status cases still succeeded. We chose that percentile by comparing a few candidates on this same sample, so the gain should be confirmed on held-out applicants before it is relied on; more generally, whether a given statistic works this well depends on the dataset and model, and would need checking wherever the protocol is deployed.
+
+An applicant must check both the digest and the verification key against an independent record: neither proves on its own which model or circuit it belongs to, so a lender able to substitute either between applicants could still produce verifying proofs.
+
+The proof protects the lender's private inputs, but the lender sees the full application, and the public digest lets anyone check a guess of $(W,b)$; a hiding commitment would address this second risk.
+
+\begin{thebibliography}{9}
+\footnotesize
+\setlength{\itemsep}{0pt}
+\setlength{\parskip}{0pt}
+\bibitem{extraction} F. Tramèr, F. Zhang, A. Juels, M. K. Reiter, and T. Ristenpart, “Stealing machine learning models via prediction APIs,” in \emph{Proc. USENIX Security}, 2016, pp. 601--618.
+\bibitem{regb} Consumer Financial Protection Bureau, \href{https://www.consumerfinance.gov/rules-policy/regulations/1002/9/}{Regulation B, 12 C.F.R. \S~1002.9(a)(2), (b)(2) and official interpretations of paragraph 9(b)(2), comments 2, 4 and 5}.
+\bibitem{faith} G. Shanklin, J. N\v{e}me\v{c}ek, and A. J. Biega, “Navigating disagreement among criteria for evaluating explanation faithfulness,” \href{https://arxiv.org/abs/2611.06846}{arXiv:2611.06846}, 2026.
+\bibitem{expproof} C. Yadav, E. Laufer, D. Boneh, and K. Chaudhuri, “ExpProof: Operationalizing explanations for confidential models with ZKPs,” in \emph{Proc. ICML}, 2025, pp. 70183--70204.
+\bibitem{ezkl} Zkonduit, “EZKL,” release 23.0.5, 2026. \url{https://github.com/zkonduit/ezkl}.
+\bibitem{credit} H. Hofmann, “Statlog (German Credit Data),” UCI Machine Learning Repository, 1994, doi: 10.24432/C5NC77.
+\end{thebibliography}
+\end{document}

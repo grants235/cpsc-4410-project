@@ -1,0 +1,5 @@
+model,k,sample,applicants,approved,queries,rank,parameters,error,missing_columns
+LogReg,2,denied,200,0,4600,60,62,1.7201625843064816,18 59
+LogReg,2,coverage,10,9,230,62,62,1.492829609316355e-14,
+LogReg,4,denied,200,0,4600,60,62,1.7201625843064843,18 59
+LogReg,4,coverage,10,9,230,62,62,2.5418187493703235e-14,

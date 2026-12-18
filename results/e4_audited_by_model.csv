@@ -1,0 +1,5 @@
+model,regime,applicants,agreement
+LogReg,B0,150,1.0
+LogReg,B1,150,1.0
+MLP_S,B0,150,1.0
+MLP_S,B1,150,1.0

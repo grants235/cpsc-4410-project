@@ -1,0 +1,28 @@
+\begin{tikzpicture}[x=.01\columnwidth,y=1pt,
+    font=\fontsize{8}{9.5}\selectfont,
+    flow/.style={-{Stealth[length=4pt,width=4pt]},line width=.65pt,draw=ink},
+    msg/.style={midway,above=1pt,inner sep=0pt,fill=white},
+    party/.style={draw=ink,line width=.65pt,fill=soft,text=ink,font=\bfseries\footnotesize,
+           minimum width=.27\columnwidth,minimum height=14pt,inner sep=0pt}]
+\definecolor{ink}{HTML}{063859}
+\definecolor{soft}{HTML}{E7ECF0}
+\fill[soft,rounded corners=2pt] (0,0) rectangle (99,-23);
+\node[text=ink,font=\bfseries\footnotesize] at (49.5,-6) {Regulator};
+\node at (49.5,-16) {Publishes encoding, $k$, thresholds and reporting mode};
+\foreach \x in {14,85}{
+  \draw[flow] (\x,-23)--(\x,-32);
+  \draw[ink!45,densely dashed] (\x,-46)--(\x,-121);
+}
+\node[party] at (14,-39) {Lender};
+\node[party] at (85,-39) {Applicant};
+\node[text=ink,font=\bfseries\scriptsize] at (49.5,-37) {ONCE PER CIRCUIT};
+\draw[flow] (14,-62)--node[msg]{Digest $c$, settings, verification key}(85,-62);
+\fill[soft] (0,-67) rectangle (99,-78);
+\node[text=ink,font=\bfseries\scriptsize] at (49.5,-72.5) {PER APPLICATION};
+\draw[flow] (85,-93)--node[msg]{Application $x$}(14,-93);
+\draw[flow] (14,-113)--node[msg]{Decision, reasons, pass bits, proof}(85,-113);
+\fill[soft,rounded corners=2pt] (0,-121) rectangle (47.5,-145);
+\fill[soft,rounded corners=2pt] (51.5,-121) rectangle (99,-145);
+\node[align=center,text=ink] at (23.75,-133) {Keeps $W,b$ private\\Builds witness and proof};
+\node[align=center,text=ink] at (75.25,-133) {Checks proof, inputs,\\digest and verdicts};
+\end{tikzpicture}
