@@ -25,6 +25,8 @@
 Verifying that an explanation is faithful to a machine learning model generally requires access to the model itself. We develop a system that lets a model owner prove in zero knowledge that a reported explanation satisfies three criteria for faithfulness, committing in advance to the model and the reference values used to measure each feature's effect. We implement the system using Halo2 and evaluate it on explanations of credit denials; across three models, proofs stay under 60~KB and verify in under a second. We further find that a lender free to choose its own reference values can systematically omit a sensitive attribute while satisfying all three criteria; prescribing a public reference profile instead reduces such omissions from 45 of 48 cases to one.
 \end{abstract}
 
+\textit{Code: }\url{https://github.com/grants235/cpsc-4410-project/}
+
 \section{Introduction}
 
 An explanation of a model's decision is \emph{faithful} to the extent that it accurately describes how the model arrived at that decision. If an explanation names the features most responsible for a decision, its faithfulness depends on whether those features actually had the greatest influence on the outcome. How can the person receiving such an explanation check whether it is faithful?
